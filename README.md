@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Hotel Management System
 
 The Hotel Management System is a VB.NET project designed to assist hotel staff with various tasks related to the hotel's daily operations. This system can be used to manage hotel room bookings, track employee data, and monitor customer reservations, as well as many other hotel management tasks.
@@ -90,3 +91,6 @@ Install secondary Assets through VB.NET 2022
 
 If you have any feedback, please reach out to us at uzertechs@gmail.com
 
+=======
+# Hotel-Management-System
+>>>>>>> 63bd63cf97811ccf538442aeb6cfff0eb2e41938
